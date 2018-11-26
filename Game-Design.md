@@ -379,3 +379,5 @@ This is where the currently active power-ups will be shown. The power-up will ap
 ## Resources
 
 Software: Unity (development), Maya (simple modelling), Photoshop (simple textures for models), Pro Tools (sound design), Ableton Live (music)
+
+[Back to Home](https://github.com/MConceicao/1Second/wiki)
