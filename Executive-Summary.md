@@ -38,3 +38,4 @@ Average revenue estimate (sales without steampart):	$1,005,635
 
 Despite the average results, the games researched have shown polarizing and inconclusive results, with some games having mixed to slightly negative reviews but large player bases, due to the sub $1 prices they practice, but also positive score games like Speedrunners which charge a higher price. Despite that, the average price falls under $10, so it’s highly recommended to set the price around that value.
 
+[Back to Home](https://github.com/MConceicao/1Second/wiki)
