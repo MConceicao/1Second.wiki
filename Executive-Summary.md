@@ -2,6 +2,7 @@
 
 ## 1 Second
 **“Enjoy it before time’s up in the clock of your life”**
+
 A side-scrolling platform runner for Windows PCs
 
 ## Main heading
