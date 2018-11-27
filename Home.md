@@ -4,4 +4,8 @@
 
 [Executive Summary](https://github.com/MConceicao/1Second/wiki/Executive-Summary)
 
+[Art Production Guidelines](https://github.com/MConceicao/1Second/wiki/Art-Production-Guidelines)
+
+[Technical Design](https://github.com/MConceicao/1Second/wiki/Technical-Design)
+
 [Game Design](https://github.com/MConceicao/1Second/wiki/Game-Design)
