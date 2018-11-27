@@ -122,6 +122,8 @@ Power-ups are collectables found out during the level. Each one gets activated i
 
 ### i. Robe
 
+![Robe](https://github.com/MConceicao/1Second/blob/master/robe.png)
+
 Purpose: protect from obstacles; no time penalty
 
 Animation: highlighted blue outline
@@ -131,6 +133,8 @@ Parent weapon/tool: attached to character’s body
 Lifetime: 10 seconds
 
 ### ii. Clock
+
+![Clock](https://github.com/MConceicao/1Second/blob/master/clock.jpg)
 
 Purpose: removes 60 seconds
 
@@ -154,19 +158,24 @@ Age: 100 to 85 (elder)
 
 Description: old man; big beard; uses walking stick; slow
 
+![MoceOld](https://github.com/MConceicao/1Second/blob/master/moce.png)
+
 **b. Aesthetics and background story**
 
 Mood: dangerous, tense, horrible, scary
 
 Immediately, the world becomes an horrendous scenario, frightening, hoping to scare Moce and to make him give up. A tough journey is about to come so he must get ready to leave the border of Hell.
 
+![Hell](https://github.com/MConceicao/1Second/blob/master/hell.png)
+
 **c. Weapons and tools**
 
 Items carried by the playable character to interact with the game performing some of the main mechanics. They can be improved with upgrades attached along the level.
 
-
 **i. Walking stick**
-    
+
+![Cane](https://github.com/MConceicao/1Second/blob/master/cane.jpg)    
+
 Main Weapon
 
 Purpose: attack, destroy obstacles
@@ -176,6 +185,8 @@ Animation: depends on the obstacle
 Context: as an elder, Moce need this to walk
 
 **ii. Dentures**
+
+![Dentures](https://github.com/MConceicao/1Second/blob/master/dentures.jpg)
 
 Secondary Weapon
 
@@ -216,6 +227,8 @@ There is an icon shown on the screen during the game. And the items are also vis
 
 **i. Rubber tip**
 
+![RubberTip](https://github.com/MConceicao/1Second/blob/master/rubber.jpg)
+
 Purpose: jump higher to reach other platforms or items
 
 Animation: bounces
@@ -225,6 +238,8 @@ Parent weapon/tool: Walking stick
 Hazard: spikes on the ground
 
 **ii. Umbrella stick**
+
+![Umbrella](https://github.com/MConceicao/1Second/blob/master/umbrella.png)
 
 Purpose: glide fast, saving time
 
@@ -236,6 +251,8 @@ Hazard: upside-down spikes
 
 **iii. Denture glue (aka toothpaste)**
 
+![Denture glue](https://github.com/MConceicao/1Second/blob/master/corega.png)
+
 Purpose: launch dentures farther away to get higher items
 
 Animation: liquid leaves the denture stretching like chewing gum
@@ -244,8 +261,9 @@ Parent weapon/tool: Dentures
 
 Hazard: Dentures are launched towards non-collectable items
 
-
 **iv. Magnet**
+
+![Magnet](https://github.com/MConceicao/1Second/blob/master/magnet.png)
 
 Purpose: attract items nearby Dentures when launched
 
@@ -261,27 +279,37 @@ On collision, obstacles take precious seconds from Moce’s time bar. Time slows
 
 **i. Stairs**
 
+![Stairs](https://github.com/MConceicao/1Second/blob/master/stairs.jpg)
+
 The bane of every old person, the stairs are sure to trip Moce due to his shuffling of his feet while walking. Moce can overcome the stairs by using his cane to jump over them.
 
 **ii. Dogs**
+
+![Dogs](https://github.com/MConceicao/1Second/blob/master/dogs.jpg)
 
 Moving, barking, overall an annoyance that Moce has two ways to deal with. Either Moce can jump to avoid small or large dogs, or he can swing his cane to scare away larger dogs. Smaller dogs cannot be swung at with the cane.
 
 **iii. Diseases**
 
+![Disease](https://github.com/MConceicao/1Second/blob/master/virus.jpg)
+
 Everybody gets diseases from time to time, that’s no lie… but when you’re an old man, even a basic cough can be the sign of something serious. Bacterial cells will home in on Moce the same way as with the dogs, but every variant can be dispatched easily with the swinging of his cane.
 
 **iv. Technology**
+
+![Tech](https://github.com/MConceicao/1Second/blob/master/tech.jpg)
 
 “Where do I put the letter in this thingamajig to send to your aunt?” - A quote you’re very likely to have heard before or a similar variant. New technology is something that Moce, like many old people never managed to adopt and confuses him. Use the cane to get rid of them or jump over the computers and appliances that get in Moce’s path.
 
 **v. Eyesight**
 
+![Glasses](https://github.com/MConceicao/1Second/blob/master/glasses.jpg)
+
 As we get older, our eyesight tends to get worse, and this is no exception for Moce. Broken glasses are something that Moce must avoid at all costs. Jump over them with his cane.
 
 **f. Sound / Music**
 
-Music:    Dark, moody, desolate (e.g., faster version of: https://youtu.be/b0toHJ7gCf4)
+Music:    Dark, moody, desolate (e.g., faster version of: [The Haxan Cloak - Mist](https://youtu.be/b0toHJ7gCf4) )
 
 Possible genres for the music: Dark Ambient, Drone
 
@@ -359,6 +387,8 @@ cry, pacifier, baby carriage, heaven
 * Some years don’t have levels because there would be too many levels. Those years will be greyed with no level associated.
 
 ## HUD (Heads-Up Display)
+
+![HUD](https://github.com/MConceicao/1Second/blob/master/HUD.png)
 
 **(1) Time Bar (with number count)**
 
