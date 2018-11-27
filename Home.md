@@ -1,5 +1,7 @@
 # Welcome to the 1Second wiki!
 
+![Logo](https://github.com/MConceicao/1Second/blob/master/Logodoc.png)
+
 1 Second is a side-scrolling platform runner for Windows PCs
 
 [Executive Summary](https://github.com/MConceicao/1Second/wiki/Executive-Summary)
