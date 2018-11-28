@@ -43,7 +43,9 @@ Marking the childhood of many of the young adults of today, Genndy Tartakovsky�
 ## 1st Chapter Mood
 
 The first chapter is set in hell, as result of Moce committing the sin of suicide. The environment is barren, rocky, with red tints and plenty of fire to go around. Despite being set in hell, Moce isn’t going to face demons, but rather the problems of an elderly person, with manifestations of stairs, dogs, diseases and modern technology in his path to escape.
- 
+
+![Moodboard1stchap](https://github.com/MConceicao/1Second/blob/master/Moodboard1stChap.png) 
+
 ### Influences
 
 •	Constantine (Movie)
